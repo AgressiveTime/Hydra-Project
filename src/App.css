@@ -1,0 +1,43 @@
+.app {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  flex-direction: column;
+  background-color: #302C42;
+  padding: 50px 75px;
+}
+
+/* Планшеты */
+@media (max-width: 1200px) {
+  .app {
+    padding: 40px 50px;
+  }
+}
+
+/* Маленькие планшеты */
+@media (max-width: 900px) {
+  .app {
+    padding: 30px 40px;
+  }
+}
+
+/* Большие мобильные */
+@media (max-width: 768px) {
+  .app {
+    padding: 25px 30px;
+  }
+}
+
+/* Мобильные */
+@media (max-width: 480px) {
+  .app {
+    padding: 20px 16px;
+  }
+}
+
+/* Очень маленькие мобильные */
+@media (max-width: 360px) {
+  .app {
+    padding: 15px 12px;
+  }
+}
