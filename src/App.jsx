@@ -1,11 +1,10 @@
 import './App.css'
-import Header from './components/Header-1'
+import Block1 from './components/Block-1'
 
 function App() {
   return (
     <div className="app">
-      <Header/>
-      
+      <Block1 />
     </div>
   )
 }
